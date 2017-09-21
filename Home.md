@@ -53,3 +53,4 @@ An example is shown below
      plt.show()
      stop = timeit.default_timer()
      print(stop - start)`     
+
